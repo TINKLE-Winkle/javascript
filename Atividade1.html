@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dogs</title>
+<style>
+    
+    body{
+    font-family: Arial, sans-serif;
+    margin:20px;
+}
+
+    .visualizador{
+    width:650px;
+    border:1px solid gray;
+    padding: 20px;
+    padding-top: 0px;
+    margin-top: 15px;
+}
+
+    img{
+    width:450px;
+    height:350px;
+    object-fit:cover;
+    border:1px solid #999;
+}
+
+    button{
+    padding:4px 8px;
+    margin-right:1px;
+    font-weight: bold;
+}
+
+    .titulo{
+        margin-top: 0px;
+        margin-bottom: 10px;
+}
+
+    #contador{
+        color: gray;
+        font-weight: bold;
+    }
+
+    #raca{
+        margin-right: 5px;
+        margin-left: 10px;
+        font-weight: bold;
+}
+
+    #link{
+        font-weight: bold;
+    }
+
+    </style>
+</head>
+<body>
+
+    <h1 class="titulo">Dogs</h1>
+
+    <div class="controles">
+        <button onclick="anterior()">⬅</button>
+        <button onclick="proxima()">➡</button>
+        <input type="checkbox" id="auto">
+    </div>
+
+    <div class="visualizador">
+        <p>
+    <span id="contador"># 0 /  0</span>
+    <span id="raca"></span>
+    <a id="link" target="_blank" title="Abrir imagem">↗</a>
+</p>
+        <img id="imagem" src=" " alt="Dog">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

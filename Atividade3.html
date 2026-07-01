@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora de Conceito</title>
+<style>
+
+    body{
+    font-family: Georgia, serif;
+}
+
+    .container{
+    width: 450px;
+    margin: 30px;
+    padding: 20px;
+    border: 1px solid gray;
+}
+
+    h1{
+    color: navy;
+    text-align: center;
+}
+
+    table{
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+    td{
+    padding: 2px 20px;
+    font-size: 25px;
+}
+
+    .destacado{
+    background-color: yellow;
+    font-weight: bold;
+}
+
+    .notas{
+    display: flex;
+    justify-content: space-between;
+}
+
+    .campo{
+    display: flex;
+    flex-direction: column;
+}
+
+    label{
+    font-size: 20px;
+    color: gray;
+}
+
+    input{
+    width: 80px;
+    font-size: 20px;
+}
+
+    .resultado{
+    margin-top: 20px;
+    margin-left: 130px;
+}
+
+    .resultado p{
+    font-size: 24px;
+}
+
+    .valor{
+    display: inline-block;
+    width: 100px;
+    margin-left: 50px;
+}
+
+    #conceito{
+    color: navy;
+    font-weight: bold;
+    margin-left: 80px;
+}
+    #media{
+        margin-left: 80px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <table>
+        <tr>
+            <td colspan="2">Intervalo de valores e conceito</td>
+        </tr>
+
+        <tr id="linhaA">
+            <td>A</td>
+            <td>9.0 - 10</td>
+        </tr>
+
+        <tr id="linhaB">
+            <td>B</td>
+            <td>7.5 - 8.9</td>
+        </tr>
+
+        <tr id="linhaC">
+            <td>C</td>
+            <td>6.0 - 7.4</td>
+        </tr>
+
+        <tr id="linhaD">
+            <td>D</td>
+            <td>0 - 5.9</td>
+        </tr>
+    </table>
+
+    <h1>Calculadora de conceito</h1>
+
+    <div class="notas">
+
+        <div class="campo">
+            <label>Nota 1</label>
+            <input type="number" id="n1"
+                   min="0" max="10"
+                   value="8"
+                   oninput="calcular()">
+        </div>
+
+        <div class="campo">
+            <label>Nota 2</label>
+            <input type="number" id="n2"
+                   min="0" max="10"
+                   value="10"
+                   oninput="calcular()">
+        </div>
+
+        <div class="campo">
+            <label>Nota 3</label>
+            <input type="number" id="n3"
+                   min="0" max="10"
+                   value="6"
+                   oninput="calcular()">
+        </div>
+
+    </div>
+
+    <div class="resultado">
+
+        <p>
+            <span class="valor">Conceito</span>
+            <span id="conceito"></span>
+        </p>
+
+        <p>
+            <span class="valor">Média</span>
+            <span id="media"></span>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script3.js"></script>
+
+</body>
+</html>

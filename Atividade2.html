@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de conceito</title>
+<style>
+
+    body{
+    font-family: Georgia, serif;
+    margin: 20px;
+}
+
+    h1{
+    color: navy;
+}
+
+    .container{
+    display: flex;
+    gap: 40px;
+}
+
+    .campo{
+    display: flex;
+    flex-direction: column; 
+}
+
+    label{
+    font-size: 22px;
+    color: gray;
+    margin-bottom: 3px;
+}
+
+    input{
+    width: 90px;
+    font-size: 20px;
+}
+
+    .resultado{
+    margin-top: 15px;
+    margin-left: 145px;
+    font-size: 24px;
+}
+
+    .valor{
+    display: inline-block;
+    width: 100px;
+}
+
+    #conceito{
+    color: navy;
+    font-weight: bold;
+    margin-left: 25px;
+}
+    #media{
+        margin-left: 25px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>Calculadora de conceito</h1>
+
+<div class="container">
+
+    <div class="campo">
+        <label>Nota 1</label>
+        <input type="number" id="n1" min="0" max="10"
+               value="10" onchange="calcular()">
+    </div>
+
+    <div class="campo">
+        <label>Nota 2</label>
+        <input type="number" id="n2" min="0" max="10"
+               value="10" onchange="calcular()">
+    </div>
+
+    <div class="campo">
+        <label>Nota 3</label>
+        <input type="number" id="n3" min="0" max="10"
+               value="6" onchange="calcular()">
+    </div>
+
+</div>
+
+<div class="resultado">
+    <p>
+        <span class="valor">Conceito</span>
+        <span id="conceito"></span>
+    </p>
+
+    <p>
+        <span class="valor">Média</span>
+        <span id="media"></span>
+    </p>
+</div>
+
+<script src="script2.js"></script>
+
+</body>
+</html>
